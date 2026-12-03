@@ -1,0 +1,14 @@
+[package]
+name = "cors_ml_firewall"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4"
+dotenvy = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+linfa = "0.7"
+linfa-trees = { version = "0.7", features = ["serde"] }
+ndarray = { version = "0.15", features = ["serde"] }
+tokio = { version = "1", features = ["full"] }
